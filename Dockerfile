@@ -1,5 +1,5 @@
 FROM python:3.11-slim
-WORKDIR /srv
+WORKDIR /srv/
 COPY cloud/requirements.txt cloud/requirements.txt
 RUN pip install --no-cache-dir -r cloud/requirements.txt
 COPY cloud clouds
